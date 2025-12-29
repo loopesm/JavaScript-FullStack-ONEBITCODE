@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+
+    <title>
+        <%= title %>
+    </title>
+</head>
+<body>
+    <h1>Renderizando um HTML Dinâmico</h1>
+    <p>
+        <%= message %>
+    </p>
+
+    <div class="myDiv">
+        
+        <ul>
+            <% for( let index = 1; index <= 10; index++ ) { %>
+                <li>5 * <%= index %> = <%= 5 * index  %></li>
+            <% } %>
+        </ul>
+
+    </div>
+    
+    <script src="/script.js" async defer ></script>
+</body>
+</html>
